@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مختبرى MyLab | الموقع الرسمي للتطبيق</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Cairo', sans-serif; background: #f8fafc; color: #0f172a; }
+    .teal-grad { background: linear-gradient(135deg, #0f766e 0%, #115e59 100%); }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <header class="bg-white border-b border-teal-100 sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-2xl teal-grad flex items-center justify-center text-white font-extrabold text-xl shadow">M</div>
+        <div>
+          <h1 class="font-extrabold text-teal-800 text-lg leading-tight" data-ar="مختبرى MyLab" data-en="MyLab">مختبرى MyLab</h1>
+          <p class="text-xs text-slate-500" data-ar="الموقع الرسمي للتطبيق" data-en="Official App Website">الموقع الرسمي للتطبيق</p>
+        </div>
+      </div>
+      <button onclick="toggleLang()" id="langBtn" class="px-3 py-1.5 rounded-lg border border-teal-600 text-teal-700 font-bold text-sm hover:bg-teal-50">
+        English
+      </button>
+    </div>
+  </header>
+
+  <section class="teal-grad text-white py-12 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="w-20 h-20 mx-auto rounded-3xl bg-white/15 border border-white/30 flex items-center justify-center text-4xl font-extrabold mb-4 shadow-lg">M</div>
+      <h2 class="text-3xl md:text-4xl font-extrabold mb-2" data-ar="تطبيق مختبرى MyLab" data-en="MyLab Application">تطبيق مختبرى MyLab</h2>
+      <p class="text-teal-100 mb-5" data-ar="منصة المختبرات الطبية المتكاملة للطلاب والمختبرات" data-en="Integrated Medical Laboratory Platform for Students & Labs">منصة المختبرات الطبية المتكاملة للطلاب والمختبرات</p>
+
+      <div class="flex flex-wrap justify-center gap-2 text-xs mb-6">
+        <span class="bg-white/15 px-3 py-1 rounded-full" data-ar="أندرويد 8+" data-en="Android 8+">أندرويد 8+</span>
+        <span class="bg-white/15 px-3 py-1 rounded-full" data-ar="يعمل أوفلاين + مزامنة سحابية" data-en="Offline + Cloud Sync">يعمل أوفلاين + مزامنة سحابية</span>
+        <span class="bg-emerald-400/25 border border-emerald-200/40 px-3 py-1 rounded-full font-bold" data-ar="🎁 تجربة مجانية 30 يوم" data-en="🎁 30-Day Free Trial">🎁 تجربة مجانية 30 يوم</span>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-4">
+        <a id="downloadBtn" href="https://github.com/alemambukhary447-rgb/mylab/releases/latest" class="bg-white text-teal-800 font-extrabold px-8 py-3 rounded-xl shadow-lg hover:bg-teal-50 transition" data-ar="⬇️ تحميل التطبيق (APK)" data-en="⬇️ Download App (APK)">⬇️ تحميل التطبيق (APK)</a>
+        <a id="whatsappBtn" href="https://wa.me/249000000000" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-6 py-3 rounded-xl transition" data-ar="💬 الاشتراك / الدعم واتساب" data-en="💬 Subscribe / Support WhatsApp">💬 الاشتراك / الدعم واتساب</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 px-4 max-w-5xl mx-auto">
+    <h3 class="text-2xl font-extrabold text-center text-teal-800 mb-8" data-ar="مميزات التطبيق" data-en="App Features">مميزات التطبيق</h3>
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-sm">
+        <h4 class="font-extrabold text-teal-800 mb-1" data-ar="🎓 بوابة الطالب" data-en="🎓 Student Portal">🎓 بوابة الطالب</h4>
+        <p class="text-sm text-slate-600" data-ar="مكتبة إلكترونية مصنفة حسب السنة والمادة، جدول المحاضرات والمعامل، ملاحظات شخصية، اختبارات قصيرة، وقاموس مصطلحات طبية." data-en="E-library filtered by year & subject, lecture/lab schedule, personal notes, short quizzes, medical glossary.">مكتبة إلكترونية مصنفة حسب السنة والمادة، جدول المحاضرات والمعامل، ملاحظات شخصية، اختبارات قصيرة، وقاموس مصطلحات طبية.</p>
+      </div>
+      <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-sm">
+        <h4 class="font-extrabold text-teal-800 mb-1" data-ar="🏥 إدارة المختبر" data-en="🏥 Lab Management">🏥 إدارة المختبر</h4>
+        <p class="text-sm text-slate-600" data-ar="سجل مرضى، طلبات فحوصات، باركود للعينات، إدخال قراءات مع مدى طبيعي وتمييز تلقائي، اعتماد النتائج وتقارير PDF." data-en="Patient registry, test requests, sample barcode, readings with reference ranges and auto flags, result approval & PDF reports.">سجل مرضى، طلبات فحوصات، باركود للعينات، إدخال قراءات مع مدى طبيعي وتمييز تلقائي، اعتماد النتائج وتقارير PDF.</p>
+      </div>
+      <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-sm">
+        <h4 class="font-extrabold text-teal-800 mb-1" data-ar="🧪 أدوات المختبر" data-en="🧪 Lab Tools">🧪 أدوات المختبر</h4>
+        <p class="text-sm text-slate-600" data-ar="6 حاسبات مخبرية، دليل الأنابيب الملونة، تايمرات فحوصات بالخلفية مع تنبيه صوتي واهتزاز، بحث القيم الطبيعية ومفسر النتائج." data-en="6 lab calculators, blood tubes guide, background timers with sound & vibration, normal values search and result interpreter.">6 حاسبات مخبرية، دليل الأنابيب الملونة، تايمرات فحوصات بالخلفية مع تنبيه صوتي واهتزاز، بحث القيم الطبيعية ومفسر النتائج.</p>
+      </div>
+      <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-sm">
+        <h4 class="font-extrabold text-teal-800 mb-1" data-ar="📦 المخزون والأمان" data-en="📦 Inventory & Safety">📦 المخزون والأمان</h4>
+        <p class="text-sm text-slate-600" data-ar="خصم تلقائي من المحاليل عند إتمام التحليل، تنبيهات النفاد وانتهاء الصلاحية، نسخ احتياطي واستعادة، ومزامنة سحابية آمنة." data-en="Auto deduction of reagents on test completion, low-stock & expiry alerts, backup/restore, and secure cloud sync.">خصم تلقائي من المحاليل عند إتمام التحليل، تنبيهات النفاد وانتهاء الصلاحية، نسخ احتياطي واستعادة، ومزامنة سحابية آمنة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 px-4 bg-teal-50">
+    <div class="max-w-5xl mx-auto">
+      <h3 class="text-2xl font-extrabold text-center text-teal-800 mb-2" data-ar="التجربة المجانية والاشتراك" data-en="Free Trial & Subscription">التجربة المجانية والاشتراك</h3>
+      <p class="text-center text-slate-600 text-sm mb-8" data-ar="التطبيق مجاني بالكامل لمدة 30 يوماً من أول تشغيل. وبعدها يمكنك الاشتراك بإحدى الباقات:" data-en="Fully free for 30 days from first launch. Then subscribe with one of the plans:">التطبيق مجاني بالكامل لمدة 30 يوماً من أول تشغيل. وبعدها يمكنك الاشتراك بإحدى الباقات:</p>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl p-5 shadow border-t-4 border-teal-600">
+          <h4 class="font-extrabold text-teal-800 text-center mb-4" data-ar="🎓 باقات الطالب" data-en="🎓 Student Plans">🎓 باقات الطالب</h4>
+          <div class="space-y-2 text-sm">
+            <div class="flex justify-between p-2.5 bg-slate-50 rounded-lg"><span data-ar="شهرية (30 يوم)" data-en="Monthly (30 days)">شهرية (30 يوم)</span><b>5,000 SDG</b></div>
+            <div class="flex justify-between p-2.5 bg-slate-50 rounded-lg"><span data-ar="3 شهور (90 يوم)" data-en="3 Months (90 days)">3 شهور (90 يوم)</span><b>12,000 SDG</b></div>
+            <div class="flex justify-between p-2.5 bg-teal-50 rounded-lg border border-teal-200"><span data-ar="سنوية (365 يوم)" data-en="Yearly (365 days)">سنوية (365 يوم)</span><b>40,000 SDG</b></div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 shadow border-t-4 border-emerald-600">
+          <h4 class="font-extrabold text-emerald-800 text-center mb-4" data-ar="🏥 باقات المختبر / الموظفين" data-en="🏥 Lab / Staff Plans">🏥 باقات المختبر / الموظفين</h4>
+          <div class="space-y-2 text-sm">
+            <div class="flex justify-between p-2.5 bg-slate-50 rounded-lg"><span data-ar="شهرية (30 يوم)" data-en="Monthly (30 days)">شهرية (30 يوم)</span><b>10,000 SDG</b></div>
+            <div class="flex justify-between p-2.5 bg-slate-50 rounded-lg"><span data-ar="3 شهور (90 يوم)" data-en="3 Months (90 days)">3 شهور (90 يوم)</span><b>24,000 SDG</b></div>
+            <div class="flex justify-between p-2.5 bg-emerald-50 rounded-lg border border-emerald-200"><span data-ar="سنوية (365 يوم)" data-en="Yearly (365 days)">سنوية (365 يوم)</span><b>80,000 SDG</b></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 bg-white rounded-2xl p-5 border border-slate-100 text-sm text-slate-700">
+        <h4 class="font-extrabold text-teal-800 mb-2" data-ar="خطوات الاشتراك عبر بنكك:" data-en="How to subscribe via Bankak:">خطوات الاشتراك عبر بنكك:</h4>
+        <ol class="list-decimal pr-5 space-y-1">
+          <li data-ar="افتح التطبيق ← شاشة الاشتراك ← اختر الباقة (طالب أو مختبر)." data-en="Open app -> Subscription screen -> choose plan (Student or Lab).">افتح التطبيق ← شاشة الاشتراك ← اختر الباقة (طالب أو مختبر).</li>
+          <li data-ar="حوّل المبلغ عبر تطبيق بنكك لرقم الحساب الظاهر في التطبيق، واكتب كود المختبر/الجهاز في ملاحظة التحويل." data-en="Transfer via Bankak to the account shown in-app, and write your lab/device code in the note.">حوّل المبلغ عبر تطبيق بنكك لرقم الحساب الظاهر في التطبيق، واكتب كود المختبر/الجهاز في ملاحظة التحويل.</li>
+          <li data-ar="أرسل الإيصال عبر واتساب أو ارفع طلب دفع من التطبيق لتصلك رسالة كود التفعيل." data-en="Send receipt via WhatsApp or submit payment request in-app to get your activation code.">أرسل الإيصال عبر واتساب أو ارفع طلب دفع من التطبيق لتصلك رسالة كود التفعيل.</li>
+          <li data-ar="أدخل كود التفعيل في التطبيق ليتفعل اشتراكك فوراً (الكود يعمل مرة واحدة فقط)." data-en="Enter activation code in app to activate instantly (one-time use).">أدخل كود التفعيل في التطبيق ليتفعل اشتراكك فوراً (الكود يعمل مرة واحدة فقط).</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 px-4 max-w-4xl mx-auto">
+    <h3 class="text-xl font-extrabold text-teal-800 mb-4" data-ar="سياسة الخصوصية وحماية البيانات" data-en="Privacy Policy & Data Protection">سياسة الخصوصية وحماية البيانات</h3>
+    <div class="bg-white p-5 rounded-2xl border border-slate-100 text-sm text-slate-600 space-y-2">
+      <p data-ar="بيانات المرضى والنتائج تُحفظ محلياً على الجهاز وقاعدة بياناتك السحابية الخاصة، ولا يتم مشاركتها مع أي طرف ثالث." data-en="Patient and result data are stored locally and in your private cloud database, never shared with third parties.">بيانات المرضى والنتائج تُحفظ محلياً على الجهاز وقاعدة بياناتك السحابية الخاصة، ولا يتم مشاركتها مع أي طرف ثالث.</p>
+      <p data-ar="كل مختبر له مساحة بيانات معزولة تماماً، ولا يمكن لأي مختبر آخر الوصول لبياناته." data-en="Each lab has an isolated data space; no other lab can access its data.">كل مختبر له مساحة بيانات معزولة تماماً، ولا يمكن لأي مختبر آخر الوصول لبياناته.</p>
+    </div>
+  </section>
+
+  <footer class="mt-auto bg-teal-900 text-teal-200 py-6 px-4 text-center text-sm">
+    <p class="font-bold text-white mb-1">© 2026 Alemam Bukhary. <span data-ar="جميع الحقوق محفوظة." data-en="All Rights Reserved.">جميع الحقوق محفوظة.</span></p>
+    <p class="text-xs" data-ar="مختبرى MyLab — الموقع الرسمي للتطبيق" data-en="MyLab — Official App Website">مختبرى MyLab — الموقع الرسمي للتطبيق</p>
+  </footer>
+
+  <script>
+    let lang = 'ar';
+    function toggleLang() {
+      lang = lang === 'ar' ? 'en' : 'ar';
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-ar]').forEach(el => {
+        el.textContent = el.getAttribute(lang === 'ar' ? 'data-ar' : 'data-en');
+      });
+      document.getElementById('langBtn').textContent = lang === 'ar' ? 'English' : 'العربية';
+    }
+  </script>
+</body>
+</html>
